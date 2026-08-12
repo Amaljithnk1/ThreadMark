@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@react-oauth/google": "^0.13.5",
+    "@react-three/drei": "^10.7.8",
+    "@react-three/fiber": "^9.7.0",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
     "next": "16.2.12",
@@ -17,6 +19,7 @@
     "react-dom": "19.2.4",
     "react-is": "^16.13.1",
     "recharts": "^3.10.1",
+    "three": "^0.185.1",
     "zod": "^4.4.3",
     "zustand": "^5.0.14"
   },
