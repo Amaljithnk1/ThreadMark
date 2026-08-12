@@ -104,8 +104,8 @@ export function OnboardingChat({kind}:{kind:Kind}) {
   }
 
   return (
-    <main className="woven-grid grid min-h-screen place-items-center p-5">
-      <section className="swatch-tag w-full max-w-4xl border border-loom bg-cotton p-7 shadow-[8px_8px_0_#29335C] sm:p-10">
+    <main className="grid min-h-screen place-items-center p-5">
+      <section className="w-full max-w-4xl border border-loom bg-cotton p-7 shadow-[8px_8px_0_#29335C] sm:p-10">
         <p className="font-data text-xs uppercase tracking-[.15em] text-ochre">{kind} onboarding</p>
         <h1 className="mt-3 font-display text-4xl">Let&apos;s set up your {kind==='buyer'?'sourcing desk':'trade profile'}.</h1>
         
